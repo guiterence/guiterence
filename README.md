@@ -7,7 +7,7 @@ Building scalable, cloud-native data platforms and end-to-end data pipelines. Ex
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=guiterence&show_icons=true&theme=transparent&hide_border=true)](https://github.com/guiterence/github-readme-stats)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=guiterence&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true)](https://github.com/guiterence)
 
 </div>
 
