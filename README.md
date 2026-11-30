@@ -5,11 +5,6 @@ Building scalable, cloud-native data platforms and end-to-end data pipelines. Ex
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-t-729235107/)
 
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=guiterence&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true)](https://github.com/guiterence)
-
-</div>
 
 ---
 
